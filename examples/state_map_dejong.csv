@@ -1,0 +1,100 @@
+state,class,sections_present
+AC progenitor-like 1,malignant,97
+AC progenitor-like 2,malignant,97
+AC progenitor-like 3,malignant,97
+AC progenitor-like 4,malignant,97
+AC-gliosis-like 1,malignant,97
+AC-gliosis-like 2,malignant,89
+AC-gliosis-like 3,malignant,97
+AC-gliosis-like 4,malignant,79
+Ambiguous (TAMs),excluded,97
+Ambiguous (astrocytes),excluded,93
+Ambiguous (lymphocyte),excluded,89
+Ambiguous (neurons),excluded,97
+Ambiguous (oligo.),excluded,97
+Ambiguous (vascular),excluded,97
+Angiogenic TAMs,immune,97
+Anti-inflammatory TAMs,immune,97
+Astrocyte-like TAMs,immune,97
+B cells,immune,89
+CD4+ TEM cells,immune,97
+CD8+ T cells,immune,97
+CD8+ T cells (cytotoxic),immune,97
+Deep layer astrocytes,normal,73
+Dendritic cells,immune,97
+Endothelial (CNA-associated),vascular,97
+Endothelial (Other),vascular,97
+Endothelial (arteriole),vascular,97
+Endothelial (capillary),vascular,97
+Endothelial (venule),vascular,97
+Exc L2-3 IT,normal,87
+Exc L4 IT,normal,83
+Exc L4-5 IT,normal,97
+Exc L5 ET,normal,83
+Exc L5-6 NP,normal,83
+Exc L6 Car3,normal,73
+Exc L6 IT,normal,83
+Exc L6CT,normal,97
+Exc L6b,normal,97
+Gliosis-like,malignant,97
+HSP-response T cells,immune,97
+Homeostatic astrocytes 2,normal,97
+Hypoxic 1 (cell state),malignant,97
+Hypoxic 2 (cell state),malignant,97
+IFN-response T cells,immune,89
+Inflammatory astrocytes 1,reactive,97
+Inflammatory astrocytes 2,reactive,89
+Inh Chandelier,normal,83
+Inh LAMP5,normal,97
+Inh PAX6,normal,83
+Inh PVALB,normal,97
+Inh RELN,normal,97
+Inh SST,normal,97
+Inh SST (Chodl),normal,73
+Inh VIP,normal,97
+Interferon TAMs,immune,97
+Monocytes,immune,97
+NK cells 1,immune,97
+NK cells 2,immune,97
+NPC-neuronal-like 1,malignant,97
+NPC-neuronal-like 2,malignant,79
+NPC-neuronal-like 3,malignant,97
+NPC-neuronal-like 4,malignant,97
+NPC-neuronal-like 5,malignant,97
+Naïve T cells,immune,97
+Neural-support astrocytes,normal,97
+OPC-NPC-like 1,malignant,97
+OPC-NPC-like 2,malignant,81
+OPC-NPC-like 3,malignant,89
+OPC-like 1,malignant,97
+OPC-like 2,malignant,97
+OPC-like 3,malignant,97
+OPC-like 4,malignant,89
+OPC-like 5,malignant,93
+OPC-neuronal-like,malignant,89
+OPCs,normal,97
+OPCs (differentiating),unassigned,63
+Oligodendrocytes 1,normal,97
+Oligodendrocytes 2,normal,97
+Pericytes 1,vascular,97
+Pericytes 2,vascular,97
+Plasma cells,immune,55
+Pro-inflammatory TAMs,immune,97
+Proliferative AC-OPC-like,malignant,97
+Proliferative NPC-OPC-like,malignant,97
+Proliferative T cells,immune,97
+Proliferative TAMs,immune,97
+Proliferative nIPC-like,malignant,97
+RTN1+ TAMs,immune,97
+Resident BAM TAMs,immune,97
+Resident-TAMs,immune,97
+Stress-response TAMs,immune,87
+T reg,immune,97
+Undefined 1,excluded,89
+Undefined 2,excluded,97
+Undefined 3,excluded,97
+Undefined 4,excluded,79
+Undefined 5,excluded,55
+Undefined 6,excluded,97
+Undefined 7,excluded,97
+VLMC,vascular,97

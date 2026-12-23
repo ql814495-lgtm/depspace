@@ -1,0 +1,64 @@
+{
+  "depspace": "0.1.0",
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "config": {
+    "name": "example",
+    "out": "example_out",
+    "dependency": {
+      "gene_effect": "example_data/gene_effect.csv",
+      "model_annotation": "example_data/model.csv",
+      "common_essential": "example_data/common_essential.csv",
+      "gene_dependency": "example_data/gene_dependency.csv",
+      "inferred_common_essential": null,
+      "model_id_column": "ModelID",
+      "lineage_column": "OncotreeSubtype",
+      "lineage_value": "Example Tumour",
+      "identifier": "depmap_symbol_entrez",
+      "min_dependent_fraction": 0.15,
+      "max_other_dependent_fraction": 0.9,
+      "min_scored_fraction": 0.0,
+      "min_scored": null,
+      "dependency_probability_cut": 0.5,
+      "effect_cut": -0.5,
+      "restrict_to_genes": null
+    },
+    "spatial": {
+      "sections": "example_data/*.h5ad",
+      "state_map": "example_data/state_map.csv",
+      "reader": "generic",
+      "identifier": "symbol",
+      "malignant_cut": 0.5,
+      "normal_cut": 0.5,
+      "abundance_table": "example_data/state_abundance.csv",
+      "gene_space": null,
+      "min_spots_per_class": 20,
+      "tumour_pattern": "^(?P<tumour>[^-]+)-"
+    },
+    "optional": {
+      "normal_tissue": null,
+      "tractability": null,
+      "interactions": null
+    },
+    "root": ".",
+    "seed": 0
+  },
+  "stages": [
+    {
+      "stage": "candidates",
+      "seconds": 0.1,
+      "peak_memory_mb": NaN
+    },
+    {
+      "stage": "spatial",
+      "seconds": 1.6,
+      "peak_memory_mb": NaN
+    },
+    {
+      "stage": "enrich",
+      "seconds": 0.2,
+      "peak_memory_mb": NaN
+    }
+  ],
+  "total_seconds": 1.9
+}

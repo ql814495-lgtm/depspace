@@ -1,0 +1,41 @@
+# depspace, the configuration that reproduces the glioblastoma study.
+# Every threshold the pipeline uses appears here. Nothing is hard-coded.
+
+name: gbm
+root: /mnt/user-data/folders/LUAD_DepMap
+out: 05_results/depspace_clitest
+seed: 0
+
+dependency:
+  gene_effect:               01_depmap/CRISPRGeneEffect.csv
+  gene_dependency:           01_depmap/CRISPRGeneDependency.csv
+  model_annotation:          01_depmap/Model.csv
+  common_essential:          01_depmap/AchillesCommonEssentialControls.csv
+  inferred_common_essential: 01_depmap/CRISPRInferredCommonEssentials.csv
+  model_id_column: ModelID
+  lineage_column:  OncotreeSubtype
+  lineage_value:   "Glioblastoma, IDH-Wildtype"
+  identifier:      depmap_symbol_entrez
+  min_dependent_fraction:       0.15
+  max_other_dependent_fraction: 0.90
+  # no coverage filter; set a fraction here only to reproduce an older run
+  min_scored_fraction:          0.0
+  dependency_probability_cut:   0.5
+  effect_cut:                  -0.5
+
+spatial:
+  sections:  06_gbm_spatial/E-MTAB-17164/*.h5ad
+  reader:    dejong_h5ad
+  state_map: depspace/examples/state_map_dejong.csv
+  identifier: symbol
+  # the cohort mixes two platforms: 36601 whole-transcriptome, 18085 probe-based
+  gene_space:     36601
+  min_spots_per_class: 20
+  malignant_cut: 0.50
+  normal_cut:    0.50
+  tumour_pattern: '^(?P<tumour>[^-]+)-'
+
+optional:
+  normal_tissue: null
+  tractability:  null
+  interactions:  null

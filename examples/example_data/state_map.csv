@@ -1,0 +1,7 @@
+state,class
+Tumour state A,malignant
+Tumour state B,malignant
+Neuron,normal
+Oligodendrocyte,normal
+Macrophage,immune
+Endothelial,vascular

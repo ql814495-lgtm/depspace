@@ -1,0 +1,601 @@
+gene,screen_class,spatial_truth
+GENE0001,pan,flat
+GENE0002,pan,flat
+GENE0003,pan,flat
+GENE0004,pan,flat
+GENE0005,pan,flat
+GENE0006,pan,flat
+GENE0007,pan,flat
+GENE0008,pan,flat
+GENE0009,pan,flat
+GENE0010,pan,flat
+GENE0011,pan,flat
+GENE0012,pan,flat
+GENE0013,pan,flat
+GENE0014,pan,flat
+GENE0015,pan,flat
+GENE0016,pan,flat
+GENE0017,pan,flat
+GENE0018,pan,flat
+GENE0019,pan,flat
+GENE0020,pan,flat
+GENE0021,pan,flat
+GENE0022,pan,flat
+GENE0023,pan,flat
+GENE0024,pan,flat
+GENE0025,pan,flat
+GENE0026,pan,flat
+GENE0027,pan,flat
+GENE0028,pan,flat
+GENE0029,pan,flat
+GENE0030,pan,flat
+GENE0031,pan,flat
+GENE0032,pan,flat
+GENE0033,pan,flat
+GENE0034,pan,flat
+GENE0035,pan,flat
+GENE0036,pan,flat
+GENE0037,pan,flat
+GENE0038,pan,flat
+GENE0039,pan,flat
+GENE0040,pan,flat
+GENE0041,pan,flat
+GENE0042,pan,flat
+GENE0043,pan,flat
+GENE0044,pan,flat
+GENE0045,pan,flat
+GENE0046,pan,flat
+GENE0047,pan,flat
+GENE0048,pan,flat
+GENE0049,pan,flat
+GENE0050,pan,flat
+GENE0051,pan,flat
+GENE0052,pan,flat
+GENE0053,pan,flat
+GENE0054,pan,flat
+GENE0055,pan,flat
+GENE0056,pan,flat
+GENE0057,pan,flat
+GENE0058,pan,flat
+GENE0059,pan,flat
+GENE0060,pan,flat
+GENE0061,candidate,higher in malignant
+GENE0062,candidate,higher in malignant
+GENE0063,candidate,higher in malignant
+GENE0064,candidate,higher in malignant
+GENE0065,candidate,higher in malignant
+GENE0066,candidate,higher in malignant
+GENE0067,candidate,higher in malignant
+GENE0068,candidate,higher in malignant
+GENE0069,candidate,higher in malignant
+GENE0070,candidate,higher in malignant
+GENE0071,candidate,higher in malignant
+GENE0072,candidate,higher in malignant
+GENE0073,candidate,higher in malignant
+GENE0074,candidate,higher in malignant
+GENE0075,candidate,higher in malignant
+GENE0076,candidate,higher in malignant
+GENE0077,candidate,higher in malignant
+GENE0078,candidate,higher in malignant
+GENE0079,candidate,higher in malignant
+GENE0080,candidate,higher in malignant
+GENE0081,candidate,higher in malignant
+GENE0082,candidate,higher in malignant
+GENE0083,candidate,higher in malignant
+GENE0084,candidate,higher in malignant
+GENE0085,candidate,higher in malignant
+GENE0086,candidate,higher in malignant
+GENE0087,candidate,higher in malignant
+GENE0088,candidate,higher in malignant
+GENE0089,candidate,higher in malignant
+GENE0090,candidate,higher in malignant
+GENE0091,candidate,higher in malignant
+GENE0092,candidate,higher in malignant
+GENE0093,candidate,higher in malignant
+GENE0094,candidate,higher in malignant
+GENE0095,candidate,higher in malignant
+GENE0096,candidate,higher in malignant
+GENE0097,candidate,higher in malignant
+GENE0098,candidate,higher in malignant
+GENE0099,candidate,higher in malignant
+GENE0100,candidate,higher in malignant
+GENE0101,candidate,higher in malignant
+GENE0102,candidate,higher in malignant
+GENE0103,candidate,higher in malignant
+GENE0104,candidate,higher in malignant
+GENE0105,candidate,higher in malignant
+GENE0106,candidate,higher in malignant
+GENE0107,candidate,higher in malignant
+GENE0108,candidate,higher in malignant
+GENE0109,candidate,higher in malignant
+GENE0110,candidate,higher in malignant
+GENE0111,candidate,lower in malignant
+GENE0112,candidate,lower in malignant
+GENE0113,candidate,lower in malignant
+GENE0114,candidate,lower in malignant
+GENE0115,candidate,lower in malignant
+GENE0116,candidate,lower in malignant
+GENE0117,candidate,lower in malignant
+GENE0118,candidate,lower in malignant
+GENE0119,candidate,lower in malignant
+GENE0120,candidate,lower in malignant
+GENE0121,candidate,lower in malignant
+GENE0122,candidate,lower in malignant
+GENE0123,candidate,lower in malignant
+GENE0124,candidate,lower in malignant
+GENE0125,candidate,lower in malignant
+GENE0126,candidate,flat
+GENE0127,candidate,flat
+GENE0128,candidate,flat
+GENE0129,candidate,flat
+GENE0130,candidate,flat
+GENE0131,candidate,flat
+GENE0132,candidate,flat
+GENE0133,candidate,flat
+GENE0134,candidate,flat
+GENE0135,candidate,flat
+GENE0136,candidate,flat
+GENE0137,candidate,flat
+GENE0138,candidate,flat
+GENE0139,candidate,flat
+GENE0140,candidate,flat
+GENE0141,candidate,flat
+GENE0142,candidate,flat
+GENE0143,candidate,flat
+GENE0144,candidate,flat
+GENE0145,candidate,flat
+GENE0146,candidate,flat
+GENE0147,candidate,flat
+GENE0148,candidate,flat
+GENE0149,candidate,flat
+GENE0150,candidate,flat
+GENE0151,candidate,flat
+GENE0152,candidate,flat
+GENE0153,candidate,flat
+GENE0154,candidate,flat
+GENE0155,candidate,flat
+GENE0156,candidate,flat
+GENE0157,candidate,flat
+GENE0158,candidate,flat
+GENE0159,candidate,flat
+GENE0160,candidate,flat
+GENE0161,candidate,flat
+GENE0162,candidate,flat
+GENE0163,candidate,flat
+GENE0164,candidate,flat
+GENE0165,candidate,flat
+GENE0166,candidate,flat
+GENE0167,candidate,flat
+GENE0168,candidate,flat
+GENE0169,candidate,flat
+GENE0170,candidate,flat
+GENE0171,candidate,flat
+GENE0172,candidate,flat
+GENE0173,candidate,flat
+GENE0174,candidate,flat
+GENE0175,candidate,flat
+GENE0176,candidate,flat
+GENE0177,candidate,flat
+GENE0178,candidate,flat
+GENE0179,candidate,flat
+GENE0180,candidate,flat
+GENE0181,candidate,flat
+GENE0182,candidate,flat
+GENE0183,candidate,flat
+GENE0184,candidate,flat
+GENE0185,candidate,flat
+GENE0186,candidate,flat
+GENE0187,candidate,flat
+GENE0188,candidate,flat
+GENE0189,candidate,flat
+GENE0190,candidate,flat
+GENE0191,candidate,flat
+GENE0192,candidate,flat
+GENE0193,candidate,flat
+GENE0194,candidate,flat
+GENE0195,candidate,flat
+GENE0196,candidate,flat
+GENE0197,candidate,flat
+GENE0198,candidate,flat
+GENE0199,candidate,flat
+GENE0200,candidate,flat
+GENE0201,candidate,flat
+GENE0202,candidate,flat
+GENE0203,candidate,flat
+GENE0204,candidate,flat
+GENE0205,candidate,flat
+GENE0206,candidate,flat
+GENE0207,candidate,flat
+GENE0208,candidate,flat
+GENE0209,candidate,flat
+GENE0210,candidate,flat
+GENE0211,none,flat
+GENE0212,none,flat
+GENE0213,none,flat
+GENE0214,none,flat
+GENE0215,none,flat
+GENE0216,none,flat
+GENE0217,none,flat
+GENE0218,none,flat
+GENE0219,none,flat
+GENE0220,none,flat
+GENE0221,none,flat
+GENE0222,none,flat
+GENE0223,none,flat
+GENE0224,none,flat
+GENE0225,none,flat
+GENE0226,none,flat
+GENE0227,none,flat
+GENE0228,none,flat
+GENE0229,none,flat
+GENE0230,none,flat
+GENE0231,none,flat
+GENE0232,none,flat
+GENE0233,none,flat
+GENE0234,none,flat
+GENE0235,none,flat
+GENE0236,none,flat
+GENE0237,none,flat
+GENE0238,none,flat
+GENE0239,none,flat
+GENE0240,none,flat
+GENE0241,none,flat
+GENE0242,none,flat
+GENE0243,none,flat
+GENE0244,none,flat
+GENE0245,none,flat
+GENE0246,none,flat
+GENE0247,none,flat
+GENE0248,none,flat
+GENE0249,none,flat
+GENE0250,none,flat
+GENE0251,none,flat
+GENE0252,none,flat
+GENE0253,none,flat
+GENE0254,none,flat
+GENE0255,none,flat
+GENE0256,none,flat
+GENE0257,none,flat
+GENE0258,none,flat
+GENE0259,none,flat
+GENE0260,none,flat
+GENE0261,none,flat
+GENE0262,none,flat
+GENE0263,none,flat
+GENE0264,none,flat
+GENE0265,none,flat
+GENE0266,none,flat
+GENE0267,none,flat
+GENE0268,none,flat
+GENE0269,none,flat
+GENE0270,none,flat
+GENE0271,none,flat
+GENE0272,none,flat
+GENE0273,none,flat
+GENE0274,none,flat
+GENE0275,none,flat
+GENE0276,none,flat
+GENE0277,none,flat
+GENE0278,none,flat
+GENE0279,none,flat
+GENE0280,none,flat
+GENE0281,none,flat
+GENE0282,none,flat
+GENE0283,none,flat
+GENE0284,none,flat
+GENE0285,none,flat
+GENE0286,none,flat
+GENE0287,none,flat
+GENE0288,none,flat
+GENE0289,none,flat
+GENE0290,none,flat
+GENE0291,none,flat
+GENE0292,none,flat
+GENE0293,none,flat
+GENE0294,none,flat
+GENE0295,none,flat
+GENE0296,none,flat
+GENE0297,none,flat
+GENE0298,none,flat
+GENE0299,none,flat
+GENE0300,none,flat
+GENE0301,none,flat
+GENE0302,none,flat
+GENE0303,none,flat
+GENE0304,none,flat
+GENE0305,none,flat
+GENE0306,none,flat
+GENE0307,none,flat
+GENE0308,none,flat
+GENE0309,none,flat
+GENE0310,none,flat
+GENE0311,none,flat
+GENE0312,none,flat
+GENE0313,none,flat
+GENE0314,none,flat
+GENE0315,none,flat
+GENE0316,none,flat
+GENE0317,none,flat
+GENE0318,none,flat
+GENE0319,none,flat
+GENE0320,none,flat
+GENE0321,none,flat
+GENE0322,none,flat
+GENE0323,none,flat
+GENE0324,none,flat
+GENE0325,none,flat
+GENE0326,none,flat
+GENE0327,none,flat
+GENE0328,none,flat
+GENE0329,none,flat
+GENE0330,none,flat
+GENE0331,none,flat
+GENE0332,none,flat
+GENE0333,none,flat
+GENE0334,none,flat
+GENE0335,none,flat
+GENE0336,none,flat
+GENE0337,none,flat
+GENE0338,none,flat
+GENE0339,none,flat
+GENE0340,none,flat
+GENE0341,none,flat
+GENE0342,none,flat
+GENE0343,none,flat
+GENE0344,none,flat
+GENE0345,none,flat
+GENE0346,none,flat
+GENE0347,none,flat
+GENE0348,none,flat
+GENE0349,none,flat
+GENE0350,none,flat
+GENE0351,none,flat
+GENE0352,none,flat
+GENE0353,none,flat
+GENE0354,none,flat
+GENE0355,none,flat
+GENE0356,none,flat
+GENE0357,none,flat
+GENE0358,none,flat
+GENE0359,none,flat
+GENE0360,none,flat
+GENE0361,none,flat
+GENE0362,none,flat
+GENE0363,none,flat
+GENE0364,none,flat
+GENE0365,none,flat
+GENE0366,none,flat
+GENE0367,none,flat
+GENE0368,none,flat
+GENE0369,none,flat
+GENE0370,none,flat
+GENE0371,none,flat
+GENE0372,none,flat
+GENE0373,none,flat
+GENE0374,none,flat
+GENE0375,none,flat
+GENE0376,none,flat
+GENE0377,none,flat
+GENE0378,none,flat
+GENE0379,none,flat
+GENE0380,none,flat
+GENE0381,none,flat
+GENE0382,none,flat
+GENE0383,none,flat
+GENE0384,none,flat
+GENE0385,none,flat
+GENE0386,none,flat
+GENE0387,none,flat
+GENE0388,none,flat
+GENE0389,none,flat
+GENE0390,none,flat
+GENE0391,none,flat
+GENE0392,none,flat
+GENE0393,none,flat
+GENE0394,none,flat
+GENE0395,none,flat
+GENE0396,none,flat
+GENE0397,none,flat
+GENE0398,none,flat
+GENE0399,none,flat
+GENE0400,none,flat
+GENE0401,none,flat
+GENE0402,none,flat
+GENE0403,none,flat
+GENE0404,none,flat
+GENE0405,none,flat
+GENE0406,none,flat
+GENE0407,none,flat
+GENE0408,none,flat
+GENE0409,none,flat
+GENE0410,none,flat
+GENE0411,none,flat
+GENE0412,none,flat
+GENE0413,none,flat
+GENE0414,none,flat
+GENE0415,none,flat
+GENE0416,none,flat
+GENE0417,none,flat
+GENE0418,none,flat
+GENE0419,none,flat
+GENE0420,none,flat
+GENE0421,none,flat
+GENE0422,none,flat
+GENE0423,none,flat
+GENE0424,none,flat
+GENE0425,none,flat
+GENE0426,none,flat
+GENE0427,none,flat
+GENE0428,none,flat
+GENE0429,none,flat
+GENE0430,none,flat
+GENE0431,none,flat
+GENE0432,none,flat
+GENE0433,none,flat
+GENE0434,none,flat
+GENE0435,none,flat
+GENE0436,none,flat
+GENE0437,none,flat
+GENE0438,none,flat
+GENE0439,none,flat
+GENE0440,none,flat
+GENE0441,none,flat
+GENE0442,none,flat
+GENE0443,none,flat
+GENE0444,none,flat
+GENE0445,none,flat
+GENE0446,none,flat
+GENE0447,none,flat
+GENE0448,none,flat
+GENE0449,none,flat
+GENE0450,none,flat
+GENE0451,none,flat
+GENE0452,none,flat
+GENE0453,none,flat
+GENE0454,none,flat
+GENE0455,none,flat
+GENE0456,none,flat
+GENE0457,none,flat
+GENE0458,none,flat
+GENE0459,none,flat
+GENE0460,none,flat
+GENE0461,none,flat
+GENE0462,none,flat
+GENE0463,none,flat
+GENE0464,none,flat
+GENE0465,none,flat
+GENE0466,none,flat
+GENE0467,none,flat
+GENE0468,none,flat
+GENE0469,none,flat
+GENE0470,none,flat
+GENE0471,none,flat
+GENE0472,none,flat
+GENE0473,none,flat
+GENE0474,none,flat
+GENE0475,none,flat
+GENE0476,none,flat
+GENE0477,none,flat
+GENE0478,none,flat
+GENE0479,none,flat
+GENE0480,none,flat
+GENE0481,none,flat
+GENE0482,none,flat
+GENE0483,none,flat
+GENE0484,none,flat
+GENE0485,none,flat
+GENE0486,none,flat
+GENE0487,none,flat
+GENE0488,none,flat
+GENE0489,none,flat
+GENE0490,none,flat
+GENE0491,none,flat
+GENE0492,none,flat
+GENE0493,none,flat
+GENE0494,none,flat
+GENE0495,none,flat
+GENE0496,none,flat
+GENE0497,none,flat
+GENE0498,none,flat
+GENE0499,none,flat
+GENE0500,none,flat
+GENE0501,none,flat
+GENE0502,none,flat
+GENE0503,none,flat
+GENE0504,none,flat
+GENE0505,none,flat
+GENE0506,none,flat
+GENE0507,none,flat
+GENE0508,none,flat
+GENE0509,none,flat
+GENE0510,none,flat
+GENE0511,none,flat
+GENE0512,none,flat
+GENE0513,none,flat
+GENE0514,none,flat
+GENE0515,none,flat
+GENE0516,none,flat
+GENE0517,none,flat
+GENE0518,none,flat
+GENE0519,none,flat
+GENE0520,none,flat
+GENE0521,none,flat
+GENE0522,none,flat
+GENE0523,none,flat
+GENE0524,none,flat
+GENE0525,none,flat
+GENE0526,none,flat
+GENE0527,none,flat
+GENE0528,none,flat
+GENE0529,none,flat
+GENE0530,none,flat
+GENE0531,none,flat
+GENE0532,none,flat
+GENE0533,none,flat
+GENE0534,none,flat
+GENE0535,none,flat
+GENE0536,none,flat
+GENE0537,none,flat
+GENE0538,none,flat
+GENE0539,none,flat
+GENE0540,none,flat
+GENE0541,none,flat
+GENE0542,none,flat
+GENE0543,none,flat
+GENE0544,none,flat
+GENE0545,none,flat
+GENE0546,none,flat
+GENE0547,none,flat
+GENE0548,none,flat
+GENE0549,none,flat
+GENE0550,none,flat
+GENE0551,none,flat
+GENE0552,none,flat
+GENE0553,none,flat
+GENE0554,none,flat
+GENE0555,none,flat
+GENE0556,none,flat
+GENE0557,none,flat
+GENE0558,none,flat
+GENE0559,none,flat
+GENE0560,none,flat
+GENE0561,none,flat
+GENE0562,none,flat
+GENE0563,none,flat
+GENE0564,none,flat
+GENE0565,none,flat
+GENE0566,none,flat
+GENE0567,none,flat
+GENE0568,none,flat
+GENE0569,none,flat
+GENE0570,none,flat
+GENE0571,none,flat
+GENE0572,none,flat
+GENE0573,none,flat
+GENE0574,none,flat
+GENE0575,none,flat
+GENE0576,none,flat
+GENE0577,none,flat
+GENE0578,none,flat
+GENE0579,none,flat
+GENE0580,none,flat
+GENE0581,none,flat
+GENE0582,none,flat
+GENE0583,none,flat
+GENE0584,none,flat
+GENE0585,none,flat
+GENE0586,none,flat
+GENE0587,none,flat
+GENE0588,none,flat
+GENE0589,none,flat
+GENE0590,none,flat
+GENE0591,none,flat
+GENE0592,none,flat
+GENE0593,none,flat
+GENE0594,none,flat
+GENE0595,none,flat
+GENE0596,none,flat
+GENE0597,none,flat
+GENE0598,none,flat
+GENE0599,none,flat
+GENE0600,none,flat

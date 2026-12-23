@@ -1,0 +1,33 @@
+# depspace on the simulated example data. Paths are relative to this file.
+# First run:  python make_example_data.py
+# Then:       depspace check example_config.yaml
+#             depspace run   example_config.yaml
+
+name: example
+out: example_out
+seed: 0
+
+dependency:
+  gene_effect:      example_data/gene_effect.csv
+  gene_dependency:  example_data/gene_dependency.csv
+  model_annotation: example_data/model.csv
+  common_essential: example_data/common_essential.csv
+  model_id_column: ModelID
+  lineage_column:  OncotreeSubtype
+  lineage_value:   "Example Tumour"
+  identifier:      depmap_symbol_entrez
+  min_dependent_fraction:       0.15
+  max_other_dependent_fraction: 0.90
+  dependency_probability_cut:   0.5
+  effect_cut:                  -0.5
+
+spatial:
+  sections:        example_data/*.h5ad
+  reader:          generic
+  abundance_table: example_data/state_abundance.csv
+  state_map:       example_data/state_map.csv
+  identifier:      symbol
+  min_spots_per_class: 20
+  malignant_cut: 0.50
+  normal_cut:    0.50
+  tumour_pattern: '^(?P<tumour>[^-]+)-'
